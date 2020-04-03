@@ -1,5 +1,5 @@
-Welcome to the Minesweeper wiki!
-how to run the release
+# Welcome to the Minesweeper wiki!
+## how to run the release
 Double Click to run in default difficulty (0) else run it with args
 
 `java -jar Minesweeper.jar 0 or 1 or 2`
