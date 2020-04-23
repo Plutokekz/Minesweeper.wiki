@@ -1,9 +1,14 @@
 # Welcome to the Minesweeper wiki!
-## how to run the release
-Double Click to run in default difficulty (0) else run it with args
+## How to run the release
 
-`java -jar Minesweeper.jar 0 or 1 or 2`
+### Double Click to run
+![](https://i.ibb.co/tXgvx19/grafik.png)
 
-0 = 9*9 Field with 10 mines 
-1 = 16 * 16 with 40 mines
-2 = 30 * 16 with 99 mines
+### Change languages (needs a restart)
+![](https://i.ibb.co/TqsJqn6/grafik.png)
+
+### Switch difficulties
+![](https://i.ibb.co/fNhdCTh/grafik.png)
+
+### Look at the scoreboard
+![](https://i.ibb.co/VwmwTBL/grafik.png)
