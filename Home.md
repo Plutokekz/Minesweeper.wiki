@@ -5,6 +5,12 @@
 ![](https://i.ibb.co/tXgvx19/grafik.png)
 
 ### Change languages (needs a restart)
+#### Available languages
+* English
+* German
+* Korean
+
+
 ![](https://i.ibb.co/TqsJqn6/grafik.png)
 
 ### Switch difficulties
